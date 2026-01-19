@@ -1,0 +1,14 @@
+2026-01-14 17:14:54,512 [INFO] ====== START RIM INSPECTION API TEST ======
+2026-01-14 17:14:54,512 [INFO] LOGIN → {'login': 'albert', 'password': 'albert123'}
+2026-01-14 17:14:54,723 [INFO] RESPONSE 200: {"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY4MzkyODk0LCJpYXQiOjE3NjgzOTEwOTQsImp0aSI6IjdkNzgyZTA4MDY3ZDRkYTg4ZGI0M2E5ZDY1NDJlZDA5IiwidXNlcl9pZCI6IjIifQ.m_zETFJxg42sEyunfMv8OEf-MWJ9LpuaJIO5Z5AzPNk","refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2ODQ3NzQ5NCwiaWF0IjoxNzY4MzkxMDk0LCJqdGkiOiI0MGI4MWNmMzgzNmI0MTE5OGNkNDc1N2RlMzkzZDUxZSIsInVzZXJfaWQiOiIyIn0.jmiPZJgdpV-LMZAeyUfBdRPh3D58gNs3wdP-ZNxsLKs","username":"albert","email":"albert@gmail.com"}
+2026-01-14 17:14:54,723 [INFO] REFRESH TOKEN
+2026-01-14 17:14:54,727 [INFO] RESPONSE 200: {"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY4MzkyODk0LCJpYXQiOjE3NjgzOTEwOTQsImp0aSI6ImQwNzI2Njk0OTY3ZDQ5ZWRhZTcyYmUxNzE5YjZiNjYyIiwidXNlcl9pZCI6IjIifQ.cQatGAVPlRBCvybn9ATpDs5NBTIcDPXe32y5RX5XZ4Y"}
+2026-01-14 17:14:54,727 [INFO] CREATE SCHEDULE → {'location': 'Test-928', 'scheduled_date': '2026-01-15', 'scheduled_time': '18:28'}
+2026-01-14 17:14:54,782 [INFO] RESPONSE 201: {"status":201,"message":"Schedule created successfully","success":true,"data":{"id":36,"location":"Test-928","scheduled_date":"2026-01-15","scheduled_time":"18:28:00","end_time":"18:31:00","is_canceled":false,"status":"scheduled","created_at":"2026-01-14T17:14:54.731071+05:30"}}
+2026-01-14 17:14:54,782 [INFO] CREATE IMMEDIATE SCHEDULE
+2026-01-14 17:14:54,802 [INFO] RESPONSE 201: {"status":201,"message":"Schedule created and started immediately","success":true,"data":{"id":37,"location":"Immediate-573","scheduled_date":"2026-01-14","scheduled_time":"17:14:00","end_time":"17:17:00","status":"processing"}}
+2026-01-14 17:14:54,802 [INFO] GET INSPECTIONS FOR SCHEDULE 36
+2026-01-14 17:14:54,806 [INFO] RESPONSE 200
+2026-01-14 17:14:54,806 [INFO] INSPECTIONS COUNT: 3
+2026-01-14 17:14:54,806 [INFO] GET ALL INSPECTIONS
+2026-01-14 17:14:54,811 [INFO] RESPONSE 404
